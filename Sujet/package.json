@@ -1,0 +1,21 @@
+{
+  "name": "tp3",
+  "version": "1.0.0",
+  "description": "",
+  "dependencies": {
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1",
+    "gulp-cached": "^1.1.1",
+    "gulp-cli": "^3.1.0",
+    "gulp-eslint": "^6.0.0",
+    "gulp-html": "^4.0.0",
+    "json-server": "^0.17.4",
+    "space" :  "off"
+  },
+  "scripts": {
+    "test": "gulp",
+    "start": "json-server db.json --routes routes.json --watch"
+  },
+  "author": "Njouonkou Mboutngam Mohamed Moubarak",
+  "license": "ISC"
+}
